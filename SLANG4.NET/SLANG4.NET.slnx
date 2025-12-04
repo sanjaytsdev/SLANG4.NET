@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../STEP1/STEP1.csproj" />
+  <Project Path="../STEP2/STEP2.csproj" />
+  <Project Path="../STEP3/STEP3.csproj" />
+  <Project Path="STEP4/STEP4.csproj" Id="39d78994-7f4c-4def-b2a5-75ad1c0e6722" />
+  <Project Path="STEP5/STEP5.csproj" Id="cb3f8ac4-329c-49c3-9852-da5ba0271861" />
+</Solution>

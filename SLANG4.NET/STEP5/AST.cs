@@ -1,0 +1,44 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace STEP5
+{
+    public enum OPERATOR
+    {
+        PLUS,
+        MINUS,
+        MUL,
+        DIV
+    }
+    public enum VarType 
+    { 
+        NUMERIC, 
+        BOOL, 
+        STRING 
+    }
+
+    public abstract record Exp;
+
+    public abstract record Stmt;
+
+    public record NumericConst(double Value) : Exp;
+
+    public record BoolConst(bool Value) : Exp;
+
+    public record StringConst(string Value) : Exp;
+
+    public record UnaryExp(Exp expr, OPERATOR op) : Exp;
+
+    public record BinaryExp(Exp expr1, OPERATOR op, Exp expr2) : Exp;
+
+    public record Variable(string Name) : Exp;
+
+    public record PrintStmt(Exp expr) : Stmt;
+
+    public record PrintLineStmt(Exp expr) : Stmt;
+
+    public record VarDeclStmt(VarType Type, string Name, Exp? Init) : Stmt;
+
+    public record AssignStmt(string Name, Exp Expr) : Stmt;
+}

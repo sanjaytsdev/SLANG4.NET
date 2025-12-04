@@ -1,0 +1,3 @@
+NUMERIC a = 10;
+NUMERIC b = 5;
+PRINTLN a*b;
